@@ -7,6 +7,7 @@ Per-PR attribution and contributor credits are published automatically on the co
 ## [Unreleased]
 ### Added
 - Brazilian Portuguese text normalization for numbers, common currencies, times, and units (#392, #598)
+- `gpu-cu132` build option for Jetson Orin on JetPack 7.2 (CUDA 13), arm64 with PyTorch 2.15. Build it with `docker buildx bake --load gpu-cu132-arm64`; existing images are unchanged
 
 ### Fixed
 - A URL that starts with `HTTPS://` or `Https://` is read as "https", not "http"
